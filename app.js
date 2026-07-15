@@ -1,1 +1,0 @@
-const CONFIG={bride:'Alya',groom:'Rizky',date:'2026-12-31T09:00:00',venue:'Gedung Bahagia',maps:'https://maps.google.com',gift:'BCA 123456789 a.n Alya'};
