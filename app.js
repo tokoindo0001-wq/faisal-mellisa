@@ -1,1 +1,1 @@
-body{margin:0;font-family:system-ui;background:#faf7f2;color:#333;text-align:center}.cover{height:100vh;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(180deg,#c9a227,#fff)}button{padding:12px 26px;border-radius:30px;border:none;background:#222;color:#fff}.hide{display:none}section{padding:60px 20px}.cover h1{font-size:3rem}footer{padding:30px;background:#222;color:#fff}
+const CONFIG={bride:'Alya',groom:'Rizky',date:'2026-12-31T09:00:00',venue:'Gedung Bahagia',maps:'https://maps.google.com',gift:'BCA 123456789 a.n Alya'};
